@@ -83,6 +83,19 @@ test('flags uniform rhythm and rewards variance', () => {
   assert.equal(analyze(HUMAN).metrics.uniformRhythm, false);
 });
 
+test('flat rhythm alone stays in grade A', () => {
+  const flat = 'The cat sat on the warm mat. The dog ran across the green yard. ' +
+    'A bird flew over the tall tree. The fish swam in the cold lake. ' +
+    'The kid played with the red ball. The man walked along the long road.';
+  const r = analyze(flat);
+  assert.equal(r.breakdown.structural.uniformRhythm, 10);
+  assert.equal(r.grade, 'A');
+});
+
+test('triad ignores "even" and "also" as list items', () => {
+  assert.ok(!analyze('The illness can be chronic, severe, or even fatal in rare cases.').findings.some((f) => f.rule === 'triad'));
+});
+
 test('sentence splitter respects abbreviations', () => {
   const s = splitSentences('Dr. Smith arrived at 5 p.m. He was late.');
   assert.equal(s.length, 2, `expected 2 sentences, got ${s.length}: ${JSON.stringify(s)}`);

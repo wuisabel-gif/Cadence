@@ -1,0 +1,67 @@
+Cadence accuracy benchmark  ·  80 samples  ·  flag when score > 10
+──────────────────────────────────────────────────────────
+recall (AI caught)        12.5%   5/40   95% CI 5.5-26.1%
+specificity (human clean) 80.0%   32/40   95% CI 65.2-89.5%
+false-positive rate       20.0%
+precision                 38.5%
+F1                        18.9%
+accuracy                  46.3%
+score distribution:
+  human  min   0  median    1  mean   4.5  max  22
+  ai     min   0  median  2.5  mean   3.8  max  20
+rule diagnostics (human rate / AI rate):
+  hollow-confidence    0.0% / 2.5%
+  triad                5.0% / 7.5%
+──────────────────────────────────────────────────────────
+43 misclassified:
+  jh06  human  score 15 (B)  — human scored too high (false alarm)  · letting kids win
+  jh07  human  score 19 (B)  — human scored too high (false alarm)  · smelly compost fix
+  jh15  human  score 11 (B)  — human scored too high (false alarm)  · Britannica ends print
+  jh20  human  score 20 (B)  — human scored too high (false alarm)  · airline layoffs
+  jh25  human  score 22 (B)  — human scored too high (false alarm)  · composting basics
+  jh30  human  score 13 (B)  — human scored too high (false alarm)  · phishing scam advice
+  jh32  human  score 12 (B)  — human scored too high (false alarm)  · chicken creole recipe
+  jh37  human  score 11 (B)  — human scored too high (false alarm)  · carbon monoxide response
+  ja01  ai  score 0 (A)  — AI scored too low (missed)  · squeaky bike chain
+  ja03  ai  score 0 (A)  — AI scored too low (missed)  · picky eater toddler
+  ja04  ai  score 4 (A)  — AI scored too low (missed)  · credit-stealing coworker
+  ja05  ai  score 0 (A)  — AI scored too low (missed)  · car loan versus savings
+  ja07  ai  score 0 (A)  — AI scored too low (missed)  · tomato leaf curl
+  ja08  ai  score 0 (A)  — AI scored too low (missed)  · post-workout soreness
+  ja09  ai  score 7 (A)  — AI scored too low (missed)  · patching drywall hole
+  ja10  ai  score 2 (A)  — AI scored too low (missed)  · black bean soup recipe
+  ja11  ai  score 6 (A)  — AI scored too low (missed)  · jump-starting a car
+  ja13  ai  score 0 (A)  — AI scored too low (missed)  · overnight oats recipe
+  ja14  ai  score 5 (A)  — AI scored too low (missed)  · repotting root-bound plant
+  ja15  ai  score 6 (A)  — AI scored too low (missed)  · how heat pumps work
+  ja17  ai  score 4 (A)  — AI scored too low (missed)  · northern lights cause
+  ja18  ai  score 5 (A)  — AI scored too low (missed)  · compound interest basics
+  ja19  ai  score 4 (A)  — AI scored too low (missed)  · axolotl overview
+  ja20  ai  score 5 (A)  — AI scored too low (missed)  · why leap years exist
+  ja21  ai  score 2 (A)  — AI scored too low (missed)  · library branch opening
+  ja23  ai  score 0 (A)  — AI scored too low (missed)  · soccer final recap
+  ja24  ai  score 7 (A)  — AI scored too low (missed)  · storm power outages
+  ja25  ai  score 7 (A)  — AI scored too low (missed)  · rate hike summary
+  ja26  ai  score 0 (A)  — AI scored too low (missed)  · later school start
+  ja27  ai  score 3 (A)  — AI scored too low (missed)  · open-plan offices
+  ja28  ai  score 7 (A)  — AI scored too low (missed)  · dog park letter
+  ja29  ai  score 0 (A)  — AI scored too low (missed)  · laptops in lectures
+  ja30  ai  score 2 (A)  — AI scored too low (missed)  · flu clinic press release
+  ja31  ai  score 2 (A)  — AI scored too low (missed)  · wildfire smoke advisory
+  ja32  ai  score 0 (A)  — AI scored too low (missed)  · new trail announcement
+  ja33  ai  score 0 (A)  — AI scored too low (missed)  · delivery text scam alert
+  ja34  ai  score 4 (A)  — AI scored too low (missed)  · tsunami explainer
+  ja35  ai  score 3 (A)  — AI scored too low (missed)  · dutch oven copy
+  ja36  ai  score 1 (A)  — AI scored too low (missed)  · bike shop homepage
+  ja37  ai  score 0 (A)  — AI scored too low (missed)  · move-out notice
+  ja38  ai  score 0 (A)  — AI scored too low (missed)  · practice schedule change
+  ja39  ai  score 0 (A)  — AI scored too low (missed)  · ferry captain story
+  ja40  ai  score 0 (A)  — AI scored too low (missed)  · siblings cleaning garage
+──────────────────────────────────────────────────────────
+threshold sweep (precision/recall tradeoff):
+  score >   recall   specificity   precision   F1
+       5    27.5%        67.5%       45.8%    34.4%
+      10    12.5%        80.0%       38.5%    18.9% ←
+      15     2.5%        92.5%       25.0%     4.5%
+      20     0.0%        97.5%        0.0%     0.0%
+      25     0.0%       100.0%        0.0%     0.0%

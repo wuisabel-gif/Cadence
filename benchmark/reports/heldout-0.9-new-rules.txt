@@ -1,0 +1,65 @@
+Cadence accuracy benchmark  ·  80 samples  ·  flag when score > 10
+──────────────────────────────────────────────────────────
+recall (AI caught)        2.5%   1/40   95% CI 0.4-12.9%
+specificity (human clean) 95.0%   38/40   95% CI 83.5-98.6%
+false-positive rate       5.0%
+precision                 33.3%
+F1                        4.7%
+accuracy                  48.8%
+score distribution:
+  human  min   0  median    1  mean   3.8  max  22
+  ai     min   0  median  2.5  mean   3.4  max  11
+rule diagnostics (human rate / AI rate):
+  hollow-confidence    0.0% / 2.5%
+  triad                5.0% / 7.5%
+──────────────────────────────────────────────────────────
+41 misclassified:
+  jh25  human  score 22 (B)  — human scored too high (false alarm)  · composting basics
+  jh30  human  score 12 (B)  — human scored too high (false alarm)  · phishing scam advice
+  ja01  ai  score 0 (A)  — AI scored too low (missed)  · squeaky bike chain
+  ja03  ai  score 0 (A)  — AI scored too low (missed)  · picky eater toddler
+  ja04  ai  score 4 (A)  — AI scored too low (missed)  · credit-stealing coworker
+  ja05  ai  score 0 (A)  — AI scored too low (missed)  · car loan versus savings
+  ja06  ai  score 10 (A)  — AI scored too low (missed)  · trekking poles opinion
+  ja07  ai  score 0 (A)  — AI scored too low (missed)  · tomato leaf curl
+  ja08  ai  score 0 (A)  — AI scored too low (missed)  · post-workout soreness
+  ja09  ai  score 7 (A)  — AI scored too low (missed)  · patching drywall hole
+  ja10  ai  score 2 (A)  — AI scored too low (missed)  · black bean soup recipe
+  ja11  ai  score 6 (A)  — AI scored too low (missed)  · jump-starting a car
+  ja12  ai  score 10 (A)  — AI scored too low (missed)  · descaling a kettle
+  ja13  ai  score 0 (A)  — AI scored too low (missed)  · overnight oats recipe
+  ja14  ai  score 5 (A)  — AI scored too low (missed)  · repotting root-bound plant
+  ja15  ai  score 6 (A)  — AI scored too low (missed)  · how heat pumps work
+  ja16  ai  score 10 (A)  — AI scored too low (missed)  · Erie Canal overview
+  ja17  ai  score 4 (A)  — AI scored too low (missed)  · northern lights cause
+  ja18  ai  score 5 (A)  — AI scored too low (missed)  · compound interest basics
+  ja19  ai  score 4 (A)  — AI scored too low (missed)  · axolotl overview
+  ja20  ai  score 5 (A)  — AI scored too low (missed)  · why leap years exist
+  ja21  ai  score 2 (A)  — AI scored too low (missed)  · library branch opening
+  ja22  ai  score 10 (A)  — AI scored too low (missed)  · airline job cuts
+  ja23  ai  score 0 (A)  — AI scored too low (missed)  · soccer final recap
+  ja24  ai  score 7 (A)  — AI scored too low (missed)  · storm power outages
+  ja25  ai  score 7 (A)  — AI scored too low (missed)  · rate hike summary
+  ja26  ai  score 0 (A)  — AI scored too low (missed)  · later school start
+  ja27  ai  score 3 (A)  — AI scored too low (missed)  · open-plan offices
+  ja28  ai  score 7 (A)  — AI scored too low (missed)  · dog park letter
+  ja29  ai  score 0 (A)  — AI scored too low (missed)  · laptops in lectures
+  ja30  ai  score 2 (A)  — AI scored too low (missed)  · flu clinic press release
+  ja31  ai  score 2 (A)  — AI scored too low (missed)  · wildfire smoke advisory
+  ja32  ai  score 0 (A)  — AI scored too low (missed)  · new trail announcement
+  ja33  ai  score 0 (A)  — AI scored too low (missed)  · delivery text scam alert
+  ja34  ai  score 4 (A)  — AI scored too low (missed)  · tsunami explainer
+  ja35  ai  score 3 (A)  — AI scored too low (missed)  · dutch oven copy
+  ja36  ai  score 1 (A)  — AI scored too low (missed)  · bike shop homepage
+  ja37  ai  score 0 (A)  — AI scored too low (missed)  · move-out notice
+  ja38  ai  score 0 (A)  — AI scored too low (missed)  · practice schedule change
+  ja39  ai  score 0 (A)  — AI scored too low (missed)  · ferry captain story
+  ja40  ai  score 0 (A)  — AI scored too low (missed)  · siblings cleaning garage
+──────────────────────────────────────────────────────────
+threshold sweep (precision/recall tradeoff):
+  score >   recall   specificity   precision   F1
+       5    27.5%        67.5%       45.8%    34.4%
+      10     2.5%        95.0%       33.3%     4.7% ←
+      15     0.0%        97.5%        0.0%     0.0%
+      20     0.0%        97.5%        0.0%     0.0%
+      25     0.0%       100.0%        0.0%     0.0%

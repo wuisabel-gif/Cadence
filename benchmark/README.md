@@ -24,16 +24,19 @@ Two sets, scored by the same `analyze()`:
 
 - **Regression corpus** ([corpus.json](corpus.json)): 122 samples, 62 human
   and 60 AI. Rules are tuned against it, and CI guards it.
-- **Held-out set** ([heldout-0.6.json](heldout-0.6.json)): 70 samples, 35
-  human and 35 AI. It was frozen before any 0.7.0 rule work and scored once,
-  after the vocabulary-variety rule was final. The exact reports are in
-  [reports/](reports/). It may now be used for development.
+- **Held-out set** ([heldout-0.9.json](heldout-0.9.json)): 80 samples, 40
+  human and 40 AI, in matched registers. The human side is modern: Stack
+  Exchange, Wikinews, Wikipedia, and US federal pages, all dated before
+  November 30, 2022. It was frozen before the 0.9.0 rule work and scored once,
+  after the rules were final. The exact reports are in [reports/](reports/). It
+  may now be used for development.
 - **Modern human set** ([modern-human.json](modern-human.json)): 80 human
   passages written before November 30, 2022 (Stack Exchange, Wikinews,
   Wikipedia, Wikibooks), under CC BY-SA or CC BY with source links. It checks
   that a rule does not just flag modern writing. It is development data.
-- **0.5.0 held-out set** ([heldout.json](heldout.json)): 66 samples, scored
-  once for 0.5.0 and used for development since.
+- **Earlier held-out sets** ([heldout.json](heldout.json), 66 samples, and
+  [heldout-0.6.json](heldout-0.6.json), 70 samples): each was scored once for
+  its release and has been development data since.
 
 The first 48 corpus samples are the original seed set. Most of those were written
 by the project author, who knew the rules. The rest of the corpus and all of the
@@ -46,32 +49,32 @@ Samples were split per register, alternating, before any scores were looked at.
 A sample counts as "flagged" when its score passes the A/B grade boundary
 (score > 10). Each rate carries a Wilson 95% interval.
 
-| metric | regression corpus | held-out (0.6) | modern human |
+| metric | regression corpus | held-out (0.9) | modern human |
 | --- | --- | --- | --- |
-| specificity (human left clean) | **98.4%** (61/62, CI 91 to 100%) | **85.7%** (30/35, CI 71 to 94%) | **95.0%** (76/80, CI 88 to 98%) |
-| recall (AI caught) | **31.7%** (19/60, CI 21 to 45%) | **14.3%** (5/35, CI 6 to 29%) | n/a |
-| precision | 95.0% | 50.0% | n/a |
+| specificity (human left clean) | **100%** (62/62, CI 94 to 100%) | **95.0%** (38/40, CI 84 to 99%) | **97.5%** (78/80, CI 91 to 99%) |
+| recall (AI caught) | **28.3%** (17/60, CI 19 to 41%) | **2.5%** (1/40, CI 0 to 13%) | n/a |
+| precision | 100% | 33.3% | n/a |
 
-On the same held-out set, the released 0.6.0 detector caught 2 of 35 AI samples
-with the same 5 false alarms. The new rule added recall without new false alarms
-there, and without new false alarms on the modern human set.
+On the same held-out set, the released 0.8.0 detector left 32 of 40 human
+passages clean and caught 5 of 40 AI samples. The 0.9.0 changes cut false alarms
+from 8 to 2 and catches from 5 to 1.
 
 Cutoff tradeoff on the regression corpus:
 
 | flag when score > | recall | specificity | precision |
 | --- | --- | --- | --- |
 | 5 | 40.0% | 88.7% | 77.4% |
-| 10 (A/B boundary) | 31.7% | 98.4% | 95.0% |
+| 10 (A/B boundary) | 28.3% | 100% | 100% |
 | 15 | 23.3% | 100% | 100% |
 | 25 (C, the fix-loop cutoff) | 10.0% | 100% | 100% |
 
-What this means: Cadence rarely flags a human in the regression corpus, but fresh
-text is harder. On the 0.6 held-out set it flagged 5 of 35 human passages. Two
-were flagged for uniform rhythm (a recipe and a press release) and two for
-triads in health advice. One triad match ("chronic, severe, or even") treats
-"even" as a list item, which looks like a bug. Those fixes wait for the next
-round, so this set's result stays an honest test. Recall is still low: most AI
-text that avoids the stock tells scores grade A.
+What this means: on fresh text, Cadence does not identify AI writing. With 0.8.0,
+most flags on the held-out set came from uniform rhythm alone, and that rule
+flagged more human passages than AI ones. Capping it removed most false alarms
+and most catches together, which shows the catches were not skill. What remains
+is the stated purpose: naming stock phrases and habits in a draft, whoever wrote
+it. The regression corpus still shows 28% recall because many of its AI samples
+were written to display those habits.
 
 ## Honesty caveat
 

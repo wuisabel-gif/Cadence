@@ -30,8 +30,8 @@ Structural rates are normalized per 100 words unless noted otherwise.
 
 | Signal | Activation | Contribution |
 | --- | --- | --- |
-| Uniform rhythm | At least 5 sentences and sentence-length CV `< 0.4` | `round((0.4 - CV) * 60)` |
-| Uniform rhythm, short text | 3 or 4 sentences and CV `< 0.3` | `round((0.3 - CV) * 50)` |
+| Uniform rhythm | At least 5 sentences and sentence-length CV `< 0.4` | `round((0.4 - CV) * 60)`, at most 10 |
+| Uniform rhythm, short text | 3 or 4 sentences and CV `< 0.3` | `round((0.3 - CV) * 50)`, at most 10 |
 | Adverbs | Adverb rate `> 5` | `round((rate - 5) * 2)` |
 | Em dashes | Em-dash rate `> 2.5` | `round((rate - 2.5) * 3)` |
 | Triad density | At least 3 sentences and triad findings / sentence count `> 0.25` | `round((density - 0.25) * 40)` |
@@ -51,7 +51,12 @@ chosen so that modern human prose (Stack Exchange answers, Wikinews, and
 Wikipedia from before November 2022) gained no new false alarms.
 
 A triad finding needs exactly three items. A list with a fourth item before it, or
-with a function word such as "the" as an item, is not counted.
+with a function word such as "the" or "even" as an item, is not counted.
+
+Rhythm points stop at 10, the top of grade A. Flat rhythm adds to other evidence
+but cannot move a text out of grade A alone. On the development data it flagged
+six human passages and five AI passages with no other signal, so it said nothing
+about who wrote them.
 
 After all contributions are added, the result is rounded and clamped to the range
 0–100. A threshold is only applied when the relevant structural condition is met;
