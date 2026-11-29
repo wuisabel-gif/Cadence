@@ -1,0 +1,802 @@
+[
+  {
+    "id": "jh01",
+    "label": "human",
+    "note": "baked buns safety",
+    "source": "cooking.stackexchange.com answer by Stephie",
+    "url": "https://cooking.stackexchange.com/a/114913",
+    "license": "CC BY-SA 4.0",
+    "date": "2021-03-22",
+    "register": "explanation",
+    "text": "There are two differences between your buns and a tin can. First, your buns were heated to a core temperature of under 100°C. Yes, your oven was probably set way higher, but the water content in your filling prevents it from getting hotter than boiling water. Commercial canning is done in the vicinity of 120-130°C, which is possible because the cans are cooked under pressure. So unlike in a can, most pathogens were destroyed, but not necessarily all of them. For human consumption, that’s perfectly fine as long as the remaining ones don’t get the time-temperature combo to regrow."
+  },
+  {
+    "id": "jh02",
+    "label": "human",
+    "note": "fire extinguisher reuse",
+    "source": "diy.stackexchange.com answer by JRaef",
+    "url": "https://diy.stackexchange.com/a/174244",
+    "license": "CC BY-SA 4.0",
+    "date": "2019-09-12",
+    "register": "explanation",
+    "text": "Fire extinguishers (here in the US anyway) are REQUIRED to not be usable after being discharged, partial or not, because you can never know HOW MUCH extinguishing material was discharged by just looking at the pressure gauge. So the valves are designed with breakaway seals that, once broken, will not hold the charge for very long, forcing you to replace it or have it recharged and re-certified by the manufacturer. These are devices used in saving lives, it's all very serious from their perspective."
+  },
+  {
+    "id": "jh03",
+    "label": "human",
+    "note": "tipping in Germany",
+    "source": "travel.stackexchange.com answer by Hagen von Eitzen",
+    "url": "https://travel.stackexchange.com/a/124723",
+    "license": "CC BY-SA 4.0",
+    "date": "2018-10-28",
+    "register": "casual",
+    "text": "Tipping is not at all mandatory in Germany and usually the service personnel does not rely on tips as much as in the USA, say. Usually, if you do not state the amount you want to round up to (\"make it X EUR\" — or \"Stimmt so\" if you do not expect change at all), they will start picking up coins from their purse and give you the exact amount of change without even a frown. Nevertheless, they sometimes do this search for coins suitably slowly to give you the opportunity to correct your forgetfulness by specifying your tip while they are searching or by simply not picking up all the change."
+  },
+  {
+    "id": "jh04",
+    "label": "human",
+    "note": "insurance expected value",
+    "source": "money.stackexchange.com answer by DJClayworth",
+    "url": "https://money.stackexchange.com/a/106017",
+    "license": "CC BY-SA 4.0",
+    "date": "2019-03-04",
+    "register": "explanation",
+    "text": "In terms of pure expectation of return, taking out insurance is always a losing proposition - by which I mean on average people who take insurance lose money on it. Simplistically the amount you get back times the percentage chance of you needing it is always less than the premium, and you know this is true because insurance companies (who are very, very good at statistics) design it to be that way. After all, they do want to make a profit."
+  },
+  {
+    "id": "jh05",
+    "label": "human",
+    "note": "coworker search questions",
+    "source": "workplace.stackexchange.com answer by Monica Cellio",
+    "url": "https://workplace.stackexchange.com/a/9627",
+    "license": "CC BY-SA 3.0",
+    "date": "2013-02-12",
+    "register": "casual",
+    "text": "When this happens to me I usually ask \"what search terms did you try?\". This way if they did try to search I might be able to help them search more effectively, and if they didn't they sometimes say \"ummm...\" and go away. Keeping open the possibility of the first is important; even if I strongly suspect they didn't try I will act as if they did. That way if they did I don't look bad."
+  },
+  {
+    "id": "jh06",
+    "label": "human",
+    "note": "letting kids win",
+    "source": "parenting.stackexchange.com answer by Karl Bielefeldt",
+    "url": "https://parenting.stackexchange.com/a/7398",
+    "license": "CC BY-SA 3.0",
+    "date": "2013-02-04",
+    "register": "casual",
+    "text": "What makes a children's game a children's game is the element of chance generally greatly outweighing the element of strategy. In other words, it doesn't take much for a child to win legitimately. I recently had the exact opposite experience as yours with my five year-old son. He got a new game for Christmas where you flip over two cards to find a match. I made a conscious decision not to let him win, and he didn't for the first 10 times or so we played. When he finally did win, he was ecstatic because he knew I didn't just hand it to him. Now he wins every third game or so, and he is learning both to win and lose graciously."
+  },
+  {
+    "id": "jh07",
+    "label": "human",
+    "note": "smelly compost fix",
+    "source": "gardening.stackexchange.com answer by Shane",
+    "url": "https://gardening.stackexchange.com/a/746",
+    "license": "CC BY-SA 3.0",
+    "date": "2011-06-20",
+    "register": "how-to",
+    "text": "Bad smelling compost is usually a sign of too much nitrogen material in your compost. If you have too much nitrogen in your compost it will start to generate ammonia. You need a balance of 1 part nitrogen to 30 parts carbon based material to have a good compost pile. Your grass clippings are a source of nitrogen and are probably the main problem. It's not a big deal if you can balance it with enough carbon based material. Dried leaves, wood chips, straw, and shredded newspaper are a good source of carbon."
+  },
+  {
+    "id": "jh08",
+    "label": "human",
+    "note": "helmet replacement",
+    "source": "bicycles.stackexchange.com answer by bikesandcode",
+    "url": "https://bicycles.stackexchange.com/a/597",
+    "license": "CC BY-SA 3.0",
+    "date": "2010-09-02",
+    "register": "casual",
+    "text": "Helmets should be replaced roughly every 5 years and after any crash where your head makes contact with the ground. Helmets will crumble, compress or otherwise deform in sometimes hard to see ways when you hit the deck. The structural integrity of the thing will be massively diminished after even a relatively tame fall. This is one area where you don't want to mess around much."
+  },
+  {
+    "id": "jh09",
+    "label": "human",
+    "note": "two-sock blister theory",
+    "source": "outdoors.stackexchange.com answer by Stereotypical",
+    "url": "https://outdoors.stackexchange.com/a/1014",
+    "license": "CC BY-SA 3.0",
+    "date": "2012-02-09",
+    "register": "explanation",
+    "text": "Hiking blisters are from friction. When things shift, your sock is more likely to stay with your boot than your foot as the two fabrics (or leather and fabric) will catch each other. This leaves the sock moving against your foot, which causes friction. When you wear two socks, specifically a smooth liner and a wool hiking sock, the outer sock moves against the inner sock instead of against your foot and less friction is created. Less friction = fewer blisters."
+  },
+  {
+    "id": "jh10",
+    "label": "human",
+    "note": "daily word output",
+    "source": "writing.stackexchange.com answer by David Thornley",
+    "url": "https://writing.stackexchange.com/a/41205",
+    "license": "CC BY-SA 4.0",
+    "date": "2019-01-11",
+    "register": "casual",
+    "text": "I can type at about 5K words per hour, but I can't write nearly that fast. I need to think of what's going on. I need to keep some sort of consistency, and I can't remember all the details. I need to do some planning. My creativity seems to burn out somewhere around 5K words each day. Putting words on the computer screen is one thing; knowing which words to type is another."
+  },
+  {
+    "id": "jh11",
+    "label": "human",
+    "note": "partner checking phone",
+    "source": "interpersonal.stackexchange.com answer by Erik",
+    "url": "https://interpersonal.stackexchange.com/a/2040",
+    "license": "CC BY-SA 3.0",
+    "date": "2017-08-18",
+    "register": "opinion",
+    "text": "You are right to be bothered by this. Not specifically because she goes through your phone, but because you explicitly told her you do not want her to go through your phone, and she did it anyway. The real problem is your partner broke your trust, not the means by which she did so. The most important parts of relationships are communication and trust. By ignoring your boundaries and not talking about it, your partner is failing both of those. Some people might be okay with their partners going through their phone, some might not. It doesn't matter. What matters, is that if you say \"No\", you are able to trust that your partner either listens to you, or talks to you about it openly."
+  },
+  {
+    "id": "jh12",
+    "label": "human",
+    "note": "cat on keyboard",
+    "source": "lifehacks.stackexchange.com answer by Hector",
+    "url": "https://lifehacks.stackexchange.com/a/9532",
+    "license": "CC BY-SA 3.0",
+    "date": "2015-10-06",
+    "register": "how-to",
+    "text": "Animals need boundaries. The only way to prevent that from happening is to set boundaries with him. If he steps on the keyboard, remove him from the desk and place him on the ground. You will need to REPEATEDLY do this EVERY TIME. He will very quickly learn that as soon as he steps on the keyboard, that means he is going to be removed from the desk. It may take him 30 minutes of continually doing this, it may take 2 hours of continually doing this, but as long as you are consistent, he will learn quickly."
+  },
+  {
+    "id": "jh13",
+    "label": "human",
+    "note": "celebrity workout myths",
+    "source": "fitness.stackexchange.com answer by Alec",
+    "url": "https://fitness.stackexchange.com/a/45058",
+    "license": "CC BY-SA 4.0",
+    "date": "2022-04-30",
+    "register": "casual",
+    "text": "There are no secret workouts. The beautiful demigod beefcakes known as Chris Hemsworth and Chris Evans (and for that matter, Chris Pratt) have personal trainers who tailor their every workout to their exact needs. No program. Just different workouts depending on the current short-term goals. Need a bigger chest? We're adding this exercise to the plan. Need bigger arms? We're adding that exercise to the plan. Need to adjust the shoulder-to-bicep ratio? We're adding this exercise to the plan."
+  },
+  {
+    "id": "jh14",
+    "label": "human",
+    "note": "professor extending class",
+    "source": "academia.stackexchange.com answer by Bill Barth",
+    "url": "https://academia.stackexchange.com/a/28339",
+    "license": "CC BY-SA 3.0",
+    "date": "2014-09-11",
+    "register": "opinion",
+    "text": "I guess I'm going to be the contrary opinion here. I don't think your professor's request is reasonable at all. Class time is scheduled the way it is so that people can plan the rest of their lives around the schedule. In this case, nobody but you seems to have anything from 12:50 on, but that shouldn't encourage the prof to monopolize that time. Some may think your extracurricular activity is trivial or that you should skip it, but that math club could easily have been another class or your job. The professor is in a position of power, and he should respect his position by not trying to compel you to work outside the system because it's convenient to him. Several of your peers may actually appreciate that you're the lone hold out even if they won't ever admit it."
+  },
+  {
+    "id": "jh15",
+    "label": "human",
+    "note": "Britannica ends print",
+    "source": "Wikinews: Encyclopaedia Britannica to stop publishing after 244 years (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=3283188",
+    "license": "CC BY 2.5",
+    "date": "2015-03-04",
+    "register": "news",
+    "text": "After a 244-year span in print, the Encyclopædia Britannica will discontinue its published volumes. With less than 1% of revenue coming from print versions, Jorge Cauz, Britannica's president, indicates there simply is not sufficient demand for the print publication. In the last 11 years demand has plummeted due to competition from Wikipedia and Britannica's own digital version. With a $1,395 price tag for the print version, many people have switched to the online version of Britannica or free sources such as Wikipedia. Critics of Britannica are often quick to point out that Wikipedia is regularly updated by tens of thousands of users on a wider range of topics. Britannica remains confident that their customers will appreciate their style of articles and the expert contributors."
+  },
+  {
+    "id": "jh16",
+    "label": "human",
+    "note": "astronaut returns",
+    "source": "Wikinews: Peggy Whitson, record-breaking 'American space ninja', returns to Earth (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=4348797",
+    "license": "CC BY 2.5",
+    "date": "2017-09-21",
+    "register": "news",
+    "text": "Whitson was greeted with flowers, a pair of sunglasses and a medical team. All three arriving on the capsule, Whitson, fellow top-ten endurance astronaut Fyodor Yurchikhin, and NASA astronaut Jack Fischer, were carried from the capsule in chairs because they were no longer used to Earth's gravity. Because of Hurricane Harvey, which flooded the Johnson Space Center and much of the rest of Texas the previous week, NASA was unable to send a plane to pick them up at their landing site. Instead the European Space Agency transported all three to Cologne, Germany."
+  },
+  {
+    "id": "jh17",
+    "label": "human",
+    "note": "Super Bowl recap",
+    "source": "Wikinews: Super Bowl 50: Denver Broncos defeat Carolina Panthers 24–10 (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=4320621",
+    "license": "CC BY 2.5",
+    "date": "2017-06-07",
+    "register": "news",
+    "text": "Miller ended the game with six tackles, 2.5 sacks and two forced fumbles and was awarded the Super Bowl Most Valuable Player Award. Manning, who is the oldest quarterback to start a Super Bowl at the age of 39 and is rumored to have played his final game in the National Football League, completed 13 of 23 passes for 141 yards with an interception and a lost fumble. The Broncos recorded only 194 yards, the fewest by a Super Bowl winner."
+  },
+  {
+    "id": "jh18",
+    "label": "human",
+    "note": "Gaza ceasefire",
+    "source": "Wikinews: Israel and Palestinian militants agree to ceasefire after worst Gaza violence since 2014 (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=4452818",
+    "license": "CC BY 2.5",
+    "date": "2018-12-19",
+    "register": "news",
+    "text": "On Tuesday, Hamas and the Islamic Jihad Movement in Palestine, among other Palestinian militant groups in the Gaza Strip, announced a ceasefire agreement with Israel. The agreement was brokered by Egypt and the United Nations. A renewal of violence between Israel and militants in Gaza occurred on Monday and Tuesday. According to Hamas, hostilities resumed as a consequence of an Israeli raid within Gaza. The raid operation occurred on Sunday, killing seven Palestinian militants and an Israeli officer. About 400 rockets were fired from Gaza. Israel's Iron Dome air defensive system intercepted some of these, some missed their targets, but some still reached cities. Israel, meanwhile, launched over 100 aerial strikes on militant targets, and naval strikes against Hamas ships."
+  },
+  {
+    "id": "jh19",
+    "label": "human",
+    "note": "Shriver obituary",
+    "source": "Wikinews: US politician and activist Sargent Shriver dies aged 95 (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=1417975",
+    "license": "CC BY 2.5",
+    "date": "2012-02-27",
+    "register": "news",
+    "text": "Sargent Shriver, the 21st US Ambassador to France, died Tuesday at the age of 95 in Maryland, of complications from Alzheimer's disease. He served as the ambassador to France under US Presidents Lyndon B. Johnson and Richard Nixon. Shriver was born Robert Sargent Shriver, Jr. on November 9, 1915 in Westminster, Maryland. He also served in the US Navy during World War II. Shriver was a candidate for Vice President of the United States with former US Senator George McGovern in 1972 when McGovern's first pick, Thomas Eagleton resigned from the Democratic ticket. He and McGovern lost the election to Nixon and Agnew."
+  },
+  {
+    "id": "jh20",
+    "label": "human",
+    "note": "airline layoffs",
+    "source": "Wikinews: Air Canada to lay off over a thousand machinists (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=1178557",
+    "license": "CC BY 2.5",
+    "date": "2011-02-12",
+    "register": "news",
+    "text": "Canadian airline Air Canada has said that it will be laying off 1,010 machinists seconded to work at the Aveos Fleet Performance aircraft maintenance company. The layoffs will take place in April and June, with 470 and 540 workers to be laid off in each month, respectively. They will affect some 445 workers in Montreal, 345 in Winnipeg, and 220 in Vancouver; 195 layoffs are to be permanent and the other 815 temporary. The layoffs reflect reduced demand for maintenance of the Airbus A319 and A320 planes in Air Canada's fleet, according to the Canadian Press. Mitigation efforts by the company meant that there would be fewer workers permanently laid off, but at the cost of more temporary layoffs."
+  },
+  {
+    "id": "jh21",
+    "label": "human",
+    "note": "Venezuelan economy shrinks",
+    "source": "Wikinews: Venezuelan economy shrank by 5.8% in fourth quarter of 2009 (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=973868",
+    "license": "CC BY 2.5",
+    "date": "2010-03-09",
+    "register": "news",
+    "text": "According to reports from the Venezuelan central bank, the country's economy contracted by 5.8% in the final quarter of the last fiscal year, the third consecutive quarter of shrinkage. The Venezuelan economy contracted by 3.3% for the whole of 2009. The bank attributed the causes of this lack of growth primarily due to \"the weakness of the price of oil and output reductions\" from OPEC, as well as the ongoing global economic slowdown. Economic analysts predict Venezuela's economy to post only small growth throughout this year. \"Venezuela did better than most countries at the beginning of the global recession, but now it's in greater trouble,\" commented financial writer Juan Pablo Fuentes of Moody's Economy.com."
+  },
+  {
+    "id": "jh22",
+    "label": "human",
+    "note": "fan convention report",
+    "source": "Wikinews: Tim Curry, TV premiere screenings, cosplay feature at Fan Expo Canada (Wikinews contributors)",
+    "url": "https://en.wikinews.org/w/index.php?oldid=4589299",
+    "license": "CC BY 2.5",
+    "date": "2020-10-24",
+    "register": "news",
+    "text": "Toronto pop culture convention Fan Expo Canada has wrapped for another year. It ran from Thursday to Sunday. Major panels included Tim Curry and the cast of Rocky Horror Picture Show, Beauty and the Beast voices Robby Benson and Paige O'Hara, actors Kathleen Turner, Richard Dreyfuss, Anthony Daniels, Felicia Day, and child leads from Stranger Things. Canadian television channel Space hosted a Star Trek: Discovery panel with seven lead cast members. On the heels of sister event Toronto Comic Con's Degrassi reunion event, the lineup included a twentieth anniversary panel with the stars of another Canadian high school television series, Student Bodies."
+  },
+  {
+    "id": "jh23",
+    "label": "human",
+    "note": "octopus overview",
+    "source": "Wikipedia: Octopus (Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1115454825",
+    "license": "CC BY-SA 3.0",
+    "date": "2022-10-11",
+    "register": "explanation",
+    "text": "Octopuses inhabit various regions of the ocean, including coral reefs, pelagic waters, and the seabed; some live in the intertidal zone and others at abyssal depths. Most species grow quickly, mature early, and are short-lived. In most species, the male uses a specially adapted arm to deliver a bundle of sperm directly into the female's mantle cavity, after which he becomes senescent and dies, while the female deposits fertilised eggs in a den and cares for them until they hatch, after which she also dies. Strategies to defend themselves against predators include the expulsion of ink, the use of camouflage and threat displays, the ability to jet quickly through the water and hide, and even deceit. All octopuses are venomous, but only the blue-ringed octopuses are known to be deadly to humans."
+  },
+  {
+    "id": "jh24",
+    "label": "human",
+    "note": "typewriter overview",
+    "source": "Wikipedia: Typewriter (Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1118746013",
+    "license": "CC BY-SA 3.0",
+    "date": "2022-10-28",
+    "register": "explanation",
+    "text": "A typewriter is a mechanical or electromechanical machine for typing characters. Typically, a typewriter has an array of keys, and each one causes a different single character to be produced on paper by striking an inked ribbon selectively against the paper with a type element. At the end of the nineteenth century, the term 'typewriter' was also applied to a person who used such a device. The first commercial typewriters were introduced in 1874, but did not become common in offices until after the mid-1880s. The typewriter quickly became an indispensable tool for practically all writing other than personal handwritten correspondence. It was widely used by professional writers, in offices, business correspondence in private homes, and by students preparing written assignments."
+  },
+  {
+    "id": "jh25",
+    "label": "human",
+    "note": "composting basics",
+    "source": "Wikipedia: Compost (Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1118243231",
+    "license": "CC BY-SA 3.0",
+    "date": "2022-10-25",
+    "register": "explanation",
+    "text": "At the simplest level, composting requires gathering a mix of 'greens' (green waste) and 'browns' (brown waste). Greens are materials rich in nitrogen such as leaves, grass, and food scraps. Browns are woody materials rich in carbon, such as stalks, paper, and wood chips. The materials break down into humus in a process taking months. Composting can be a multi-step, closely monitored process with measured inputs of water, air, and carbon- and nitrogen-rich materials. The decomposition process is aided by shredding the plant matter, adding water, and ensuring proper aeration by regularly turning the mixture in a process using open piles or \"windrows.\" Fungi, earthworms, and other detritivores further break up the organic material. Aerobic bacteria and fungi manage the chemical process by converting the inputs into heat, carbon dioxide, and ammonium."
+  },
+  {
+    "id": "jh26",
+    "label": "human",
+    "note": "aqueduct overview",
+    "source": "Wikipedia: Aqueduct (water supply) (Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1112344308",
+    "license": "CC BY-SA 3.0",
+    "date": "2022-09-25",
+    "register": "explanation",
+    "text": "An aqueduct is a watercourse constructed to carry water from a source to a distribution point far away. In modern engineering, the term aqueduct is used for any system of pipes, ditches, canals, tunnels, and other structures used for this purpose. The term aqueduct also often refers specifically to a bridge carrying an artificial watercourse. Aqueducts were used in ancient Greece, ancient Egypt, and ancient Rome. The simplest aqueducts are small ditches cut into the earth. Much larger channels may be used in modern aqueducts. Aqueducts sometimes run for some or all of their path through tunnels constructed underground. Modern aqueducts may also use pipelines. Historically, agricultural societies have constructed aqueducts to irrigate crops and supply large cities with drinking water."
+  },
+  {
+    "id": "jh27",
+    "label": "human",
+    "note": "potato cookbook entry",
+    "source": "Wikibooks: Cookbook:Potato (Wikibooks contributors)",
+    "url": "https://en.wikibooks.org/w/index.php?oldid=3665976",
+    "license": "CC BY-SA 3.0",
+    "date": "2020-03-07",
+    "register": "explanation",
+    "text": "A potato is a tuber. Originally from South America, the potato is now grown and used as a foodstuff in most parts of the world and is valued for its relative ease of growing and its high carbohydrate content. It is also extremely versatile in the kitchen and can be served boiled, roasted, baked, shallow-fried or deep-fried. There is a large number of varieties of potato, each of which has its own qualities and uses. Finally, some potatoes are harvested while still relatively immature (\"new potatoes\"), while others (\"old potatoes\") are left to grow to their maximum size. This also affects the texture and flavour."
+  },
+  {
+    "id": "jh28",
+    "label": "human",
+    "note": "burn first aid",
+    "source": "Wikibooks: First Aid/Burns (Wikibooks contributors)",
+    "url": "https://en.wikibooks.org/w/index.php?oldid=3778520",
+    "license": "CC BY-SA 3.0",
+    "date": "2020-12-04",
+    "register": "how-to",
+    "text": "After the victim feels some relief, cover the burn loosely with a sterile, dry (preferably non-adhesive) dressing, such as \"cling film\". Do not use butter, oils, creams, etc.; they can trap heat and increase risk of infection. They will also need to be cleaned out by the hospital later, which only increases the pain the patient must endure. Also do not use antiseptics that may aggravate sensitive skin. Treat for shock. Burns affect the body's ability to regulate temperature. Ensure the person does not become over-heated (very rare) or chilled (very common). Cool the burn wound not the burn patient."
+  },
+  {
+    "id": "jh29",
+    "label": "human",
+    "note": "power outage prep",
+    "source": "Power Outages, FEMA/Ready.gov (archived 2022)",
+    "url": "https://web.archive.org/web/20220101014537id_/https://www.ready.gov/power-outages",
+    "license": "public-domain",
+    "date": "2022-01-01",
+    "register": "gov",
+    "text": "Take an inventory of the items you need that rely on electricity. Plan for batteries and other alternative power sources to meet your needs when the power goes out, such as a portable charger or power bank. Have flashlights for every household member. Determine whether your home phone will work in a power outage and how long battery backup will last."
+  },
+  {
+    "id": "jh30",
+    "label": "human",
+    "note": "phishing scam advice",
+    "source": "How To Recognize and Avoid Phishing Scams, Federal Trade Commission (archived 2022)",
+    "url": "https://web.archive.org/web/20220228215117id_/https://www.consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams",
+    "license": "public-domain",
+    "date": "2022-02-28",
+    "register": "gov",
+    "text": "Scammers use email or text messages to trick you into giving them your personal information. They may try to steal your passwords, account numbers, or Social Security numbers. If they get that information, they could gain access to your email, bank, or other accounts. Scammers launch thousands of phishing attacks like these every day — and they’re often successful."
+  },
+  {
+    "id": "jh31",
+    "label": "human",
+    "note": "leftovers food safety",
+    "source": "Leftovers and Food Safety, USDA Food Safety and Inspection Service (archived 2022)",
+    "url": "https://web.archive.org/web/20220302112055id_/https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+    "license": "public-domain",
+    "date": "2022-03-02",
+    "register": "gov",
+    "text": "Often when we cook at home or eat in a restaurant, we have leftovers. To ensure that leftovers are safe to eat, make sure the food is cooked to a safe temperature and refrigerate the leftovers promptly. Not cooking food to a safe temperature and leaving food out at an unsafe temperature are the two main causes of foodborne illness. Safe handling of leftovers is very important to reducing foodborne illness. Follow the USDA Food Safety and Inspection Service's recommendations for handling leftovers safely."
+  },
+  {
+    "id": "jh32",
+    "label": "human",
+    "note": "chicken creole recipe",
+    "source": "20-Minute Chicken Creole, USDA MyPlate (archived 2022)",
+    "url": "https://web.archive.org/web/20220216175031id_/https://www.myplate.gov/recipes/supplemental-nutrition-assistance-program-snap/20-minute-chicken-creole",
+    "license": "public-domain",
+    "date": "2022-02-16",
+    "register": "gov",
+    "text": "This Creole-inspired dish uses chili sauce and cayenne pepper to spice it up. Tomatoes, green pepper, celery, onions and garlic spices also surround the chicken with delicious color. This main dish can be cooked on the stovetop or with an electric skillet."
+  },
+  {
+    "id": "jh33",
+    "label": "human",
+    "note": "home composting intro",
+    "source": "Composting At Home, U.S. Environmental Protection Agency (archived 2022)",
+    "url": "https://web.archive.org/web/20220101021229id_/https://www.epa.gov/recycle/composting-home",
+    "license": "public-domain",
+    "date": "2022-01-01",
+    "register": "gov",
+    "text": "Compost is organic material that can be added to soil to help plants grow. Food scraps and yard waste together currently make up more than 30 percent of what we throw away, and could be composted instead. Making compost keeps these materials out of landfills where they take up space and release methane, a potent greenhouse gas."
+  },
+  {
+    "id": "jh34",
+    "label": "human",
+    "note": "thermostat setback advice",
+    "source": "Thermostats, U.S. Department of Energy Energy Saver (archived 2021)",
+    "url": "https://web.archive.org/web/20211227173022id_/https://www.energy.gov/energysaver/thermostats",
+    "license": "public-domain",
+    "date": "2021-12-27",
+    "register": "gov",
+    "text": "Avoid setting your thermostat at a colder setting than normal when you turn on your air conditioner. It will not cool your home any faster and could result in excessive cooling and, therefore, unnecessary expense. A common misconception associated with thermostats is that a furnace works harder than normal to warm the space back to a comfortable temperature after the thermostat has been set back, resulting in little or no savings. In fact, as soon as your house drops below its normal temperature, it will lose energy to the surrounding environment more slowly."
+  },
+  {
+    "id": "jh35",
+    "label": "human",
+    "note": "exercise types advice",
+    "source": "Four Types of Exercise Can Improve Your Health and Physical Ability, NIH National Institute on Aging (archived 2021)",
+    "url": "https://web.archive.org/web/20211229161855id_/https://www.nia.nih.gov/health/four-types-exercise-can-improve-your-health-and-physical-ability",
+    "license": "public-domain",
+    "date": "2021-12-29",
+    "register": "gov",
+    "text": "Most people tend to focus on one type of exercise or activity and think they’re doing enough. Research has shown that it’s important to get all four types of exercise: endurance, strength, balance, and flexibility. Each one has different benefits. Doing one kind also can improve your ability to do the others, and variety helps reduce boredom and risk of injury. No matter your age, you can find activities that meet your fitness level and needs!"
+  },
+  {
+    "id": "jh36",
+    "label": "human",
+    "note": "blue sky explainer",
+    "source": "Why Is the Sky Blue?, NASA Space Place (archived 2022)",
+    "url": "https://web.archive.org/web/20220119040459id_/https://spaceplace.nasa.gov/blue-sky/en/",
+    "license": "public-domain",
+    "date": "2022-01-19",
+    "register": "gov",
+    "text": "Sunlight reaches Earth's atmosphere and is scattered in all directions by all the gases and particles in the air. Blue light is scattered in all directions by the tiny molecules of air in Earth's atmosphere. Blue is scattered more than other colors because it travels as shorter, smaller waves. This is why we see a blue sky most of the time."
+  },
+  {
+    "id": "jh37",
+    "label": "human",
+    "note": "carbon monoxide response",
+    "source": "Carbon Monoxide Questions and Answers, U.S. Consumer Product Safety Commission (archived 2021)",
+    "url": "https://web.archive.org/web/20211228085228id_/https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers",
+    "license": "public-domain",
+    "date": "2021-12-28",
+    "register": "gov",
+    "text": "If you think you are experiencing any of the symptoms of CO poisoning, get outside to fresh air immediately. Leave the home and call your fire department to report your symptoms from a neighbor’s home. You could lose consciousness and die if you stay in the home. It is also important to contact a doctor immediately for a proper diagnosis. Tell your doctor that you suspect CO poisoning is causing your problems. Prompt medical attention is important if you are experiencing any symptoms of CO poisoning. If the doctor confirms CO poisoning, make sure a qualified service person checks the appliances for proper operation before reusing them."
+  },
+  {
+    "id": "jh38",
+    "label": "human",
+    "note": "rip current safety",
+    "source": "What is a rip current?, NOAA National Ocean Service (archived 2022)",
+    "url": "https://web.archive.org/web/20220108104919id_/https://oceanservice.noaa.gov/facts/ripcurrent.html",
+    "license": "public-domain",
+    "date": "2022-01-08",
+    "register": "gov",
+    "text": "Lifeguards rescue tens of thousands of people from rip currents in the U.S. every year, but it is estimated that 100 people are killed by rip currents annually. If caught in a rip current, don't fight it! Swim parallel to the shore and swim back to land at an angle."
+  },
+  {
+    "id": "jh39",
+    "label": "human",
+    "note": "IRS inflation adjustments",
+    "source": "IRS provides tax inflation adjustments for tax year 2023, Internal Revenue Service news release (archived 2022)",
+    "url": "https://web.archive.org/web/20221023003028id_/https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2023",
+    "license": "public-domain",
+    "date": "2022-10-23",
+    "register": "gov",
+    "text": "The Inflation Reduction Act extended certain energy related tax breaks and indexed for inflation the energy efficient commercial buildings deduction beginning with tax year 2023. For tax year 2023, the applicable dollar value used to determine the maximum allowance of the deduction is $0.54 increased (but not above $1.07) by $0.02 for each percentage point by which the total annual energy and power costs for the building are certified to be reduced by a percentage greater than 25 percent. The applicable dollar value used to determine the increased deduction amount for certain property is $2.68 increased (but not above $5.36) by $0.11 for each percentage point by which the total annual energy and power costs for the building are certified to be reduced by a percentage greater than 25 percent."
+  },
+  {
+    "id": "jh40",
+    "label": "human",
+    "note": "hurricane season outlook",
+    "source": "NOAA predicts above-normal 2022 Atlantic Hurricane Season, NOAA news release (archived 2022)",
+    "url": "https://web.archive.org/web/20220731213050id_/https://www.noaa.gov/news-release/noaa-predicts-above-normal-2022-atlantic-hurricane-season",
+    "license": "public-domain",
+    "date": "2022-07-31",
+    "register": "gov",
+    "text": "Forecasters at NOAA’s Climate Prediction Center, a division of the National Weather Service, are predicting above-average hurricane activity this year — which would make it the seventh consecutive above-average hurricane season. NOAA’s outlook for the 2022 Atlantic hurricane season, which extends from June 1 to November 30, predicts a 65% chance of an above-normal season, a 25% chance of a near-normal season and a 10% chance of a below-normal season. For the 2022 hurricane season, NOAA is forecasting a likely range of 14 to 21 named storms (winds of 39 mph or higher), of which 6 to 10 could become hurricanes (winds of 74 mph or higher), including 3 to 6 major hurricanes (category 3, 4 or 5; with winds of 111 mph or higher). NOAA provides these ranges with a 70% confidence."
+  },
+  {
+    "id": "ja01",
+    "label": "ai",
+    "note": "squeaky bike chain",
+    "register": "casual",
+    "prompt": "My bike chain keeps squeaking even after I oil it. What am I doing wrong?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Most likely you're putting fresh oil on top of old grime, which just makes a gritty paste. Wipe the chain down with a rag first, or use a degreaser if it's really black, and let it dry. Then put one small drop of lube on each roller while you backpedal, give it a few minutes to soak in, and wipe off everything you can from the outside. The oil only needs to be inside the links. If it still squeaks after that, check whether the noise is actually coming from the chain. A dry jockey wheel or a pedal can sound almost identical."
+  },
+  {
+    "id": "ja02",
+    "label": "ai",
+    "note": "reclining seat etiquette",
+    "register": "casual",
+    "prompt": "Is it rude to recline your seat on a short flight? Answer like you're on a travel forum.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Not rude, but read the room. The seat reclines, you paid for it, and nobody gets to tell you otherwise. That said, on a 90-minute hop I usually don't bother, because the two inches I gain aren't worth crushing somebody's laptop. My personal rules: never during meal service, always glance back first, and go slowly so the person behind has a second to move their drink. If someone tall is clearly wedged in back there, I just leave it upright. On a red-eye, though, all bets are off and everyone should recline."
+  },
+  {
+    "id": "ja03",
+    "label": "ai",
+    "note": "picky eater toddler",
+    "register": "casual",
+    "prompt": "My 4 year old refuses to eat anything but plain pasta. What should I do?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "This is really common at four, and it usually passes. The thing that helped us most was taking the pressure off. Keep serving plain pasta as one part of the meal so there's always something safe on the plate, then put a small amount of one other food next to it and say nothing about it. No bribes, no \"just one bite.\" Kids often need to see a food ten or fifteen times before they'll try it. It also helps to let them serve themselves or help stir something in the kitchen. If the list of accepted foods keeps shrinking or your child is losing weight, that's worth a conversation with the pediatrician."
+  },
+  {
+    "id": "ja04",
+    "label": "ai",
+    "note": "credit-stealing coworker",
+    "register": "casual",
+    "prompt": "A coworker keeps taking credit for my work in meetings. How do I handle it without drama?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "I'd start by assuming it's carelessness, even if you suspect it isn't, because that gives you an easy opening. Next time it happens, add to what they said instead of contradicting it: \"Right, when I put that analysis together last week, the other thing I noticed was...\" It puts your name on the work without calling anyone out. Outside the meeting, make your work visible before it gets presented. Send a short summary email to the group, or share the doc with your name on it. If it keeps happening after that, have a direct, private conversation with the coworker, and only then bring in your manager with specific examples."
+  },
+  {
+    "id": "ja05",
+    "label": "ai",
+    "note": "car loan versus savings",
+    "register": "casual",
+    "prompt": "Should I pay off my car loan early or put the money in savings? The loan is at 6.5%.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "At 6.5%, paying the loan down is hard to beat. Every extra dollar you put toward it earns you a guaranteed 6.5%, and most savings accounts pay less than that, especially after tax on the interest. The catch is liquidity. Money you send to the lender is gone, so make sure you have an emergency fund first, something like three months of expenses. If you already have that, I'd throw the extra at the loan. Before you do, check two things: that there's no prepayment penalty, and that extra payments are applied to principal and not just counted as an early next payment."
+  },
+  {
+    "id": "ja06",
+    "label": "ai",
+    "note": "trekking poles opinion",
+    "register": "casual",
+    "prompt": "Reply as a forum user: are trekking poles actually worth it for day hikes?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Depends on the hike and on your knees. On flat, well-groomed trails I leave mine in the car, since they're just one more thing to carry. On anything with real elevation, especially long descents, they make a big difference. My knees used to ache for two days after a steep downhill and now they mostly don't. They're also great for stream crossings and for poking at muddy spots before you commit. If you're unsure, borrow a pair or buy cheap aluminum ones first. You don't need the $150 carbon set to find out whether you like hiking with them."
+  },
+  {
+    "id": "ja07",
+    "label": "ai",
+    "note": "tomato leaf curl",
+    "register": "casual",
+    "prompt": "why are my tomato plant leaves curling up? quick answer pls",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Usually it's stress from heat or uneven watering. If the leaves are curling upward but still green and the plant is otherwise growing, it's protecting itself from losing moisture and you don't need to panic. Water deeply and consistently, add mulch, and give it some afternoon shade if it's really hot. Check the undersides of the leaves for aphids or whiteflies while you're at it. If the new growth is twisted and deformed instead of just curled, that points to herbicide drift or a virus, which is a different problem."
+  },
+  {
+    "id": "ja08",
+    "label": "ai",
+    "note": "post-workout soreness",
+    "register": "casual",
+    "prompt": "I just started lifting. How sore is too sore?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Some soreness a day or two after a workout is normal, especially in the first few weeks. It should feel like a dull, achy stiffness in the muscles you trained, and it should ease up once you start moving around. You can train through that. What isn't normal: sharp pain, pain in a joint instead of a muscle, pain on only one side, or soreness so bad you can't straighten your arms or walk down stairs for several days. That means you did too much too soon, so cut the weight or the number of sets next time. And if you ever notice dark, cola-colored urine along with severe soreness, see a doctor right away."
+  },
+  {
+    "id": "ja09",
+    "label": "ai",
+    "note": "patching drywall hole",
+    "register": "how-to",
+    "prompt": "How do I patch a small hole in drywall?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "For a hole smaller than a coin, such as one left by a nail or screw, you only need spackle. Scrape away any loose paper around the hole, press spackle in with a putty knife, and smooth it flush with the wall. Let it dry, sand lightly with fine-grit sandpaper, and apply a second thin coat if the patch has shrunk. For a hole up to a few inches wide, stick a self-adhesive mesh patch over it first, then cover the patch with joint compound, feathering the edges outward a few inches. Two or three thin coats work better than one thick one. Once the final coat is dry and sanded, prime the area before painting so the patch doesn't show through."
+  },
+  {
+    "id": "ja10",
+    "label": "ai",
+    "note": "black bean soup recipe",
+    "register": "how-to",
+    "prompt": "Give me a simple recipe for black bean soup.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Heat 2 tablespoons of olive oil in a large pot over medium heat. Add 1 chopped onion, 1 chopped bell pepper, and 3 minced garlic cloves, and cook until soft, about 6 minutes. Stir in 2 teaspoons of cumin and 1 teaspoon of smoked paprika and cook for 30 seconds. Add 3 cans of black beans (drained and rinsed), 3 cups of vegetable broth, and a pinch of salt. Bring to a boil, then lower the heat and simmer for 20 minutes. Blend about half the soup with an immersion blender, leaving the rest chunky. Finish with the juice of 1 lime and adjust the salt. Serve with sour cream, cilantro, and tortilla chips. Serves 4."
+  },
+  {
+    "id": "ja11",
+    "label": "ai",
+    "note": "jump-starting a car",
+    "register": "how-to",
+    "prompt": "Write step-by-step instructions for jump-starting a car.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "1. Park the working car close to the dead one without letting them touch, and turn both cars off. 2. Clamp one red cable to the positive (+) terminal of the dead battery. 3. Clamp the other red cable to the positive terminal of the good battery. 4. Clamp one black cable to the negative (-) terminal of the good battery. 5. Clamp the last black cable to an unpainted metal surface on the dead car, away from the battery. 6. Start the working car and let it run for two to three minutes. 7. Try starting the dead car. If it doesn't start, wait a few more minutes and try again. 8. Once it's running, remove the cables in the reverse order. Drive for at least 20 minutes so the battery can recharge."
+  },
+  {
+    "id": "ja12",
+    "label": "ai",
+    "note": "descaling a kettle",
+    "register": "how-to",
+    "prompt": "How do I descale an electric kettle?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Fill the kettle about halfway with equal parts white vinegar and water. Bring it to a boil, then switch it off and let it sit for 20 to 30 minutes. Pour the liquid out and wipe the inside with a soft cloth or sponge to loosen any scale that's left. Rinse several times, then boil a full kettle of plain water and discard it to get rid of the vinegar smell. If you don't have vinegar, the juice of one lemon or a tablespoon of citric acid in water works the same way. How often you need to do this depends on how hard your water is, but once every month or two is typical."
+  },
+  {
+    "id": "ja13",
+    "label": "ai",
+    "note": "overnight oats recipe",
+    "register": "how-to",
+    "prompt": "Give me a recipe for overnight oats, written like a cookbook entry.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Overnight Oats. Serves 1. Prep time: 5 minutes, plus chilling. A no-cook breakfast that you assemble the night before. In a jar or small bowl, combine 1/2 cup rolled oats, 1/2 cup milk of your choice, 1/4 cup plain yogurt, 1 tablespoon chia seeds, 1 teaspoon honey or maple syrup, and a pinch of salt. Stir well, making sure no dry oats are stuck to the bottom. Cover and refrigerate for at least 4 hours or overnight. In the morning, stir again and loosen with a splash of milk if the oats are too thick. Top with fresh berries, sliced banana, or chopped nuts. The oats will keep in the refrigerator for up to 3 days."
+  },
+  {
+    "id": "ja14",
+    "label": "ai",
+    "note": "repotting root-bound plant",
+    "register": "how-to",
+    "prompt": "How do I repot a root-bound houseplant?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Water the plant a day ahead so the root ball slides out more easily. Choose a new pot that is one size up, about one to two inches wider, with drainage holes. Tip the plant on its side and ease it out, squeezing the pot or running a knife around the inside edge if it's stuck. Gently loosen the circling roots with your fingers. If they're tightly wound, make a few shallow vertical cuts along the sides of the root ball and trim any roots that are dead or mushy. Add fresh potting mix to the new pot, set the plant at the same depth as before, and fill in around it. Water thoroughly and keep it out of direct sun for about a week while it recovers."
+  },
+  {
+    "id": "ja15",
+    "label": "ai",
+    "note": "how heat pumps work",
+    "register": "explanation",
+    "prompt": "Explain how a heat pump works.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "A heat pump moves heat from one place to another instead of generating it. It circulates a refrigerant through a loop with two coils, one outdoors and one indoors. In heating mode, the cold liquid refrigerant absorbs heat from the outside air, even when that air feels cold, and evaporates into a gas. A compressor then squeezes the gas, which raises its temperature. The hot gas flows through the indoor coil, releases its heat into the house, and condenses back into a liquid. An expansion valve lowers its pressure and temperature, and the cycle starts again. In summer a reversing valve switches the direction of flow, so the system carries heat out of the house and works as an air conditioner. Because it moves heat instead of creating it, a heat pump can deliver two to four times more heat energy than the electricity it uses."
+  },
+  {
+    "id": "ja16",
+    "label": "ai",
+    "note": "Erie Canal overview",
+    "register": "explanation",
+    "prompt": "Write an encyclopedia-style paragraph about the Erie Canal.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The Erie Canal is a historic waterway in the U.S. state of New York that connects the Hudson River at Albany with Lake Erie at Buffalo. Construction began in 1817 and the canal opened in 1825, running about 363 miles (584 km) and using a series of locks to overcome a rise of roughly 570 feet. It was the first navigable water route between the Atlantic seaboard and the Great Lakes, and it sharply reduced the cost of moving goods between the interior and the coast. The canal contributed to the rapid growth of New York City as a port and of cities along its route, including Syracuse, Rochester, and Buffalo. It was enlarged several times during the nineteenth century and now forms part of the New York State Canal System, where it is used mainly by recreational boats."
+  },
+  {
+    "id": "ja17",
+    "label": "ai",
+    "note": "northern lights cause",
+    "register": "explanation",
+    "prompt": "What causes the northern lights?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The northern lights, or aurora borealis, are caused by charged particles from the Sun hitting gases in Earth's upper atmosphere. The Sun constantly gives off a stream of electrons and protons called the solar wind. When these particles reach Earth, the planet's magnetic field steers many of them toward the polar regions. There they collide with oxygen and nitrogen atoms roughly 100 to 300 kilometers above the ground. The collisions give the atoms extra energy, which they release as light. Oxygen produces the common green glow and, at higher altitudes, red. Nitrogen produces blue and purple. Auroras are stronger and visible farther from the poles after large eruptions on the Sun, when more particles arrive at once."
+  },
+  {
+    "id": "ja18",
+    "label": "ai",
+    "note": "compound interest basics",
+    "register": "explanation",
+    "prompt": "Explain compound interest in plain terms.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Compound interest means you earn interest on your interest, not just on the money you originally put in. Say you deposit $1,000 in an account that pays 5% a year. After one year you have $1,050. In the second year, the 5% is calculated on $1,050, so you earn $52.50 instead of $50. Each year the base gets a little bigger, and so does the interest. Over short periods the difference is small, but over decades it adds up. That same $1,000 would grow to about $2,650 after 20 years and about $7,040 after 40, without any new deposits. The same math works against you when you borrow, which is why credit card balances can grow so quickly."
+  },
+  {
+    "id": "ja19",
+    "label": "ai",
+    "note": "axolotl overview",
+    "register": "explanation",
+    "prompt": "Write a short encyclopedic overview of the axolotl.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The axolotl (Ambystoma mexicanum) is a species of salamander native to the lake system of Xochimilco near Mexico City. Unlike most amphibians, it typically does not undergo metamorphosis. Adults keep their larval features, including external gills and a finned tail, and remain aquatic throughout their lives, a condition known as neoteny. Axolotls usually grow to between 15 and 45 centimeters in length and feed on worms, insects, small fish, and crustaceans. The species is widely studied because of its ability to regenerate lost limbs, parts of the heart, and portions of the brain and spinal cord. Although axolotls are common in laboratories and the pet trade, the wild population has declined sharply because of urbanization, water pollution, and introduced fish, and the species is listed as critically endangered."
+  },
+  {
+    "id": "ja20",
+    "label": "ai",
+    "note": "why leap years exist",
+    "register": "explanation",
+    "prompt": "Why do we have leap years?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "We have leap years because Earth doesn't take exactly 365 days to orbit the Sun. One trip around takes about 365.2422 days, or roughly 365 days and 6 hours. If every calendar year had 365 days, the calendar would drift by about one day every four years, and over centuries the seasons would slide into different months. Adding a day to February every fourth year corrects most of that. It slightly overcorrects, though, since the extra time is a bit less than a full quarter day. To fix this, century years are leap years only if they are divisible by 400. That is why 2000 was a leap year, but 1900 was not and 2100 will not be."
+  },
+  {
+    "id": "ja21",
+    "label": "ai",
+    "note": "library branch opening",
+    "register": "news",
+    "prompt": "Write a short news article about a town opening a new public library branch.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "MILLBROOK — The town's first new library branch in more than 30 years opened its doors Saturday morning, drawing a line of residents that stretched around the block. The Eastside Branch, located on Garner Street, cost $8.4 million and was funded by a bond measure voters approved in 2021. The 14,000-square-foot building includes a children's reading room, 24 public computers, three study rooms and a community meeting space. \"People on this side of town have been asking for this for a long time,\" said library director Paula Reyes. \"Now a lot of kids can walk here after school.\" Mayor Tom Whitfield cut the ribbon at 10 a.m. Library officials said more than 1,200 people visited on opening day and 310 signed up for new cards. The branch will be open six days a week."
+  },
+  {
+    "id": "ja22",
+    "label": "ai",
+    "note": "airline job cuts",
+    "register": "news",
+    "prompt": "Write a news brief: a regional airline is cutting 300 jobs.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Regional carrier Cascade Air said Tuesday it will cut about 300 jobs, roughly 12 percent of its workforce, as it reduces service on unprofitable routes. The layoffs will affect pilots, flight attendants and ground staff at the airline's bases in Spokane and Boise, and will take effect at the end of next month. In a statement, chief executive Dana Holt cited rising fuel and maintenance costs and weaker demand on short-haul routes. The airline plans to end service to six smaller airports and retire eight of its older turboprop aircraft. The union representing Cascade's pilots said it was disappointed by the decision and would seek severance and recall rights for affected members. Passengers booked on canceled routes will be offered refunds or rebooking, the company said."
+  },
+  {
+    "id": "ja23",
+    "label": "ai",
+    "note": "soccer final recap",
+    "register": "news",
+    "prompt": "Write a news-style recap of a fictional soccer cup final that the home team won 3-1.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Riverton United won the Northern Cup for the first time in 19 years on Sunday, beating Ashford City 3-1 in front of a sellout crowd of 28,400 at Harlow Park. Striker Luis Moreno opened the scoring in the 14th minute, heading in a corner from captain Ben Okafor. Ashford equalized just before halftime through a penalty by Daniel Price after a handball in the box. The home side regained the lead in the 62nd minute when substitute Kofi Mensah scored from close range, and Moreno added his second on a counterattack in the 88th minute to seal the result. \"We've waited a long time for this,\" Riverton manager Alan Reid said after the match. \"The players were outstanding in the second half.\" Ashford finished with ten men after defender Marc Ellis was sent off in stoppage time."
+  },
+  {
+    "id": "ja24",
+    "label": "ai",
+    "note": "storm power outages",
+    "register": "news",
+    "prompt": "Write a short news report about a storm that knocked out power to 40,000 homes.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "A powerful storm swept through the region late Monday, knocking out power to about 40,000 homes and businesses and leaving roads blocked by fallen trees. Wind gusts reached 70 mph in some areas, according to the National Weather Service, and more than two inches of rain fell in under three hours. No deaths were reported. Two people were treated for minor injuries after a tree fell on a car on Route 9, police said. Utility crews worked through the night, and by Tuesday afternoon electricity had been restored to roughly half of the affected customers. The power company said it expected most remaining outages to be repaired by Wednesday evening, though some rural areas could take longer. Several schools were closed Tuesday, and officials opened a shelter at the county fairgrounds for residents without power."
+  },
+  {
+    "id": "ja25",
+    "label": "ai",
+    "note": "rate hike summary",
+    "register": "news",
+    "prompt": "Write a news summary: the central bank raises interest rates by a quarter point.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The central bank raised its benchmark interest rate by a quarter of a percentage point on Wednesday, its third increase this year, as policymakers continue their effort to bring down inflation. The decision, which was widely expected, lifts the rate to a range of 4.75 to 5 percent, the highest level in more than a decade. In a statement, the bank said inflation remains elevated and that further increases may be appropriate, depending on incoming data. Officials also noted that job growth has been strong and that unemployment remains low. Stocks ended the day slightly lower after the announcement, while bond yields were little changed. Higher rates make mortgages, car loans and credit card debt more expensive, and economists are divided over whether the bank can slow price increases without causing a recession."
+  },
+  {
+    "id": "ja26",
+    "label": "ai",
+    "note": "later school start",
+    "register": "opinion",
+    "prompt": "Write a short opinion piece arguing that schools should start later in the morning.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Ask any parent of a teenager what mornings are like and you will hear the same story: alarms ignored, breakfast skipped, a half-asleep kid stumbling toward a 7:20 bell. We tend to blame the teenager. We should blame the schedule. During adolescence, the body's internal clock shifts later, so most teens cannot fall asleep much before 11 p.m. no matter how early they go to bed. A 7:20 start guarantees they are short on sleep, and the research on what that does is consistent: lower grades, more car crashes, and higher rates of depression. Districts that have moved start times to 8:30 or later have seen attendance improve and tardiness fall. Yes, later starts complicate bus routes and after-school sports. Those are scheduling problems, and adults can solve them. We should stop asking students to learn while they are exhausted."
+  },
+  {
+    "id": "ja27",
+    "label": "ai",
+    "note": "open-plan offices",
+    "register": "opinion",
+    "prompt": "Give me your take: are open-plan offices a mistake?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "For most kinds of work, yes, I think they are. Open-plan offices were sold on the idea that removing walls would get people talking, but studies that have tracked employees before and after a move to an open layout found that face-to-face conversation went down, not up. People put on headphones and message each other instead. Meanwhile the costs are easy to see: constant noise, frequent interruptions, and no privacy for a difficult phone call. The real appeal of open offices has always been that they're cheaper per person. That said, they aren't useless. Teams that need to coordinate minute by minute, like a newsroom or a trading desk, can benefit from sitting together. The mistake is treating one layout as right for everyone. A mix of quiet rooms, shared tables, and a few doors that close works better."
+  },
+  {
+    "id": "ja28",
+    "label": "ai",
+    "note": "dog park letter",
+    "register": "opinion",
+    "prompt": "Write a letter to the editor supporting a new dog park.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "To the Editor: I am writing in support of the proposed dog park at Miller Field, which the council will vote on next week. Our town has more than 3,000 licensed dogs and not one place where they can legally run off leash. As a result, people let their dogs loose on ball fields and school grounds, which creates exactly the conflicts that opponents of the park say they are worried about. A fenced area with clear rules would move that activity to one place designed for it. The cost is modest, about $45,000, and a local volunteer group has already offered to handle upkeep. Dog parks are also good for people. I have met more of my neighbors while walking my dog than in any other way. I urge the council to vote yes."
+  },
+  {
+    "id": "ja29",
+    "label": "ai",
+    "note": "laptops in lectures",
+    "register": "opinion",
+    "prompt": "Write an opinion paragraph: should professors ban laptops in lectures?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Professors should not ban laptops outright, though I understand the temptation. The evidence that screens distract students, and the students sitting behind them, is real. But a blanket ban treats adults like children and creates problems of its own. Students with disabilities who rely on a laptop are forced to out themselves by being the only ones allowed to use one. Others simply type faster than they write, or need to refer to readings that are only available digitally. A better approach is to be honest with students about the research, set aside a section of the room for those who want to be screen-free, and design lectures that give people a reason to look up. If half the class is shopping online, the laptop may not be the main problem."
+  },
+  {
+    "id": "ja30",
+    "label": "ai",
+    "note": "flu clinic press release",
+    "register": "gov",
+    "prompt": "Write a press release from a city health department announcing free flu shot clinics.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "FOR IMMEDIATE RELEASE. The Lakewood Department of Public Health will offer free flu vaccinations at six community clinics beginning Monday, October 6. The clinics are open to all residents six months of age and older. No appointment, insurance, or identification is required. \"Getting a flu shot is the best way to protect yourself and the people around you,\" said Health Director Dr. Maria Santos. \"We want to make it as easy as possible for every resident to get vaccinated before flu season peaks.\" Clinics will be held at public libraries, senior centers, and the Main Street Recreation Center on weekdays and select Saturdays through November 15. High-dose vaccine will be available for adults 65 and older while supplies last. For a full schedule of dates and locations, visit the department's website or call 311."
+  },
+  {
+    "id": "ja31",
+    "label": "ai",
+    "note": "wildfire smoke advisory",
+    "register": "gov",
+    "prompt": "Write a public health advisory about wildfire smoke.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Smoke from wildfires is affecting air quality across the region. Smoke contains fine particles that can irritate the eyes and throat and can make heart and lung conditions worse. Children, older adults, pregnant women, and people with asthma, COPD, or heart disease are at greatest risk. To protect yourself: Stay indoors as much as possible and keep windows and doors closed. Run an air conditioner on the recirculate setting or use a portable air cleaner with a HEPA filter. Avoid strenuous outdoor activity. If you must be outside, a properly fitted N95 respirator offers some protection; cloth and surgical masks do not filter smoke particles. Check current air quality at AirNow.gov. Seek medical care if you have trouble breathing, chest pain, or a cough that does not go away."
+  },
+  {
+    "id": "ja32",
+    "label": "ai",
+    "note": "new trail announcement",
+    "register": "gov",
+    "prompt": "Write a press release from a state parks agency announcing a new trail opening.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The State Parks and Recreation Department announced today the opening of the Cedar Ridge Trail, a new 7.2-mile hiking and biking route in Pine Hollow State Park. The trail opens to the public on Saturday, May 18. Cedar Ridge Trail connects the park's main campground with the Eagle Point overlook and passes through old-growth forest and along two miles of the Little Bear River. The first 1.5 miles are paved and accessible to wheelchairs and strollers. Construction took 18 months and was paid for with $2.1 million from the state's outdoor recreation fund and federal trail grants. \"This trail opens up a part of the park that most visitors have never seen,\" said department director James Olsen. A ribbon-cutting ceremony will be held at the campground trailhead at 10 a.m. Saturday. Parking fees will be waived for the day."
+  },
+  {
+    "id": "ja33",
+    "label": "ai",
+    "note": "delivery text scam alert",
+    "register": "gov",
+    "prompt": "Write a government-style consumer alert about fake package delivery text scams.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Consumer Alert: Fake Package Delivery Texts. Scammers are sending text messages that claim to be from the Postal Service or a delivery company. The message says a package could not be delivered and asks you to click a link to update your address or pay a small redelivery fee. The link leads to a fake website that steals your personal and credit card information. What to do: Do not click on links in unexpected texts. If you are waiting for a package, go directly to the carrier's official website and enter the tracking number you received when you placed your order. Delivery companies will not text you to ask for payment. Delete the message and report it by forwarding it to 7726 (SPAM). If you already entered payment information, contact your bank or card issuer right away."
+  },
+  {
+    "id": "ja34",
+    "label": "ai",
+    "note": "tsunami explainer",
+    "register": "gov",
+    "prompt": "Write a short science explainer for an agency website: what is a tsunami?",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "A tsunami is a series of ocean waves caused by a sudden, large disturbance of the sea. Most tsunamis are triggered by earthquakes beneath the ocean floor, but they can also be caused by landslides, volcanic eruptions, and, rarely, meteorite impacts. In the deep ocean, tsunami waves may be only a few feet high and can travel as fast as a jet plane, more than 500 miles per hour. As the waves approach shallow water near the coast, they slow down and grow in height. A tsunami does not usually look like a breaking surf wave. It is more like a fast-rising flood or a wall of water, and the first wave is often not the largest. Dangerous waves and currents can continue for hours. If you are near the coast and feel a strong earthquake, move to high ground immediately."
+  },
+  {
+    "id": "ja35",
+    "label": "ai",
+    "note": "dutch oven copy",
+    "register": "marketing",
+    "prompt": "Write product copy for an enameled cast iron dutch oven.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Meet the pot you'll reach for every day. Our 5.5-quart enameled cast iron Dutch oven heats evenly, holds its temperature, and goes straight from stovetop to oven to table. Sear short ribs, simmer a Sunday sauce, or bake a crusty loaf of bread with the lid on. The smooth enamel interior needs no seasoning and cleans up easily, while the tight-fitting lid locks in moisture for tender, flavorful results. It works on all cooktops, including induction, and is oven safe to 500°F. Wide handles give you a secure grip, even with oven mitts. Available in six colors and backed by a lifetime warranty."
+  },
+  {
+    "id": "ja36",
+    "label": "ai",
+    "note": "bike shop homepage",
+    "register": "marketing",
+    "prompt": "Write a short description for a neighborhood bike repair shop's homepage.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Spoke & Wrench has been keeping the neighborhood rolling since 2009. We fix all kinds of bikes, from kids' first two-wheelers to commuter workhorses and weekend road bikes. Flat tire? We can usually sort it out while you wait. Need a full tune-up? Most are done within two days, and we'll always give you a quote before we start. We also sell refurbished bikes, locks, lights, and the parts you actually need, with no pressure to upgrade. Stop by, ask us anything, and grab a free air fill on your way out. Open Tuesday through Sunday on Maple Avenue."
+  },
+  {
+    "id": "ja37",
+    "label": "ai",
+    "note": "move-out notice",
+    "register": "email",
+    "prompt": "Write an email to my landlord giving 30 days notice that I'm moving out.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Subject: 30-Day Notice to Vacate, Unit 4B\n\nDear Mr. Alvarez,\n\nPlease accept this email as my formal 30-day notice that I will be moving out of Unit 4B at 218 Park Street. My last day in the apartment will be June 30.\n\nI will leave the unit clean and return all keys by that date. Please let me know when you would like to schedule the move-out inspection, and whether there is anything specific you need from me beforehand.\n\nMy security deposit can be sent to my new address, which I will provide before I leave.\n\nThank you for everything over the past two years.\n\nSincerely,\nJordan Lee"
+  },
+  {
+    "id": "ja38",
+    "label": "ai",
+    "note": "practice schedule change",
+    "register": "email",
+    "prompt": "Write an email to the parents on my kid's soccer team: practice is moved to Thursday at 5pm this week because the field is closed.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Subject: Practice moved to Thursday at 5 this week\n\nHi everyone,\n\nA quick schedule change: the field is closed on Tuesday, so this week's practice is moving to Thursday at 5:00 p.m. Same field, same end time of 6:15.\n\nThis is for this week only. Next week we're back to our regular Tuesday slot.\n\nIf your player can't make it Thursday, just reply and let me know so I can plan the drills. Please remember water bottles and shin guards.\n\nThanks, and see you Thursday!\n\nCoach Sam"
+  },
+  {
+    "id": "ja39",
+    "label": "ai",
+    "note": "ferry captain story",
+    "register": "fiction",
+    "prompt": "Write the opening of a short story about a ferry captain on her last crossing.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "The fog came in the way it always did in October, low and slow, erasing the far shore before the ferry had even cleared the dock. Captain Ruth Halloran didn't need the far shore. She had made this crossing eleven thousand times, give or take, and she could feel the channel in the wheel the way you feel a step in the dark. Behind her, in the passenger lounge, someone had hung a paper banner. She had pretended not to see it. Thirty-one years, and they thought she wanted a banner. She eased the throttle forward and listened to the engines settle into their note. Forty minutes to the island. Forty minutes, and then she would have to figure out who she was on land."
+  },
+  {
+    "id": "ja40",
+    "label": "ai",
+    "note": "siblings cleaning garage",
+    "register": "fiction",
+    "prompt": "Start a story about two siblings cleaning out their late father's garage.",
+    "generator": "claude (subagent, blind to detector rules)",
+    "text": "Dad never threw anything away, which was the first thing Nora said when the garage door rattled up, and the last thing either of us said for a while. Coffee cans of screws, sorted by a system only he understood. A lawnmower with no engine. Fishing rods, nine of them, though I could not remember him ever catching a fish. Danny picked up a cardboard box marked TAXES 1994 and set it back down. \"Where do we even start?\" he asked. I didn't know. I had flown in thinking this would take a weekend. Standing there with the smell of oil and cut grass, I realized we weren't clearing out a garage. We were deciding, one object at a time, what to keep of him."
+  }
+]

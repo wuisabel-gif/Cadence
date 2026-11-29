@@ -11,6 +11,21 @@ Because detector rules affect scores, any release that changes a rule says so he
 
 ## [Unreleased]
 
+### Changed
+
+- **Scores change: uniform rhythm is capped at 10 points.** Flat rhythm adds to
+  other evidence but can no longer move a text out of grade A alone. With no
+  other signal it flagged as many human passages as AI ones.
+- **Scores change: triads ignore "even" and "also" as list items.**
+- **Published accuracy is lower and more honest.** On a fresh held-out set with
+  modern human text, false alarms fell from 8 of 40 to 2 of 40. AI catches fell
+  from 5 of 40 to 1 of 40, because most had come from rhythm alone.
+
+### Added
+
+- **A 0.9 held-out set.** `benchmark/heldout-0.9.json` holds 80 samples in
+  matched registers. Both reports are in `benchmark/reports/`.
+
 ## [0.8.0] — 2026-11-26
 
 Scores are unchanged from 0.7.0. No detector rule changed.

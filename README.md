@@ -258,7 +258,7 @@ flagged and where. It is not guessing who wrote your text. It measures how the
 writing reads.
 
 If you want authorship numbers anyway, they exist. On a fresh held-out set it left
-30 of 35 human passages clean but caught only 5 of 35 AI samples. Most AI prose that
+38 of 40 human passages clean but caught only 1 of 40 AI samples. Most AI prose that
 avoids the common tells scores grade A. That recall gap does not
 worry us, because catching every machine is not the job. Catching slop is, whoever
 wrote it. Run `npm run bench` for the full table, or read [benchmark/](benchmark/).

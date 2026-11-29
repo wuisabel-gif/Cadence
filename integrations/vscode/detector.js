@@ -162,7 +162,7 @@ function findPhrases(text, list, rule, severity) {
   return findings;
 }
 
-const TRIAD_STOPWORDS = new Set(['the', 'a', 'an', 'to', 'of', 'in', 'on', 'at', 'for', 'with', 'i', 'he', 'she', 'it', 'we', 'they', 'you', 'his', 'her', 'my', 'our', 'their', 'that', 'this', 'then', 'so']);
+const TRIAD_STOPWORDS = new Set(['the', 'a', 'an', 'to', 'of', 'in', 'on', 'at', 'for', 'with', 'i', 'he', 'she', 'it', 'we', 'they', 'you', 'his', 'her', 'my', 'our', 'their', 'that', 'this', 'then', 'so', 'even', 'also']);
 
 function detectTriads(sentences) {
   // "A, B, and C" three-item lists. Light use is fine; density is the tell.
@@ -281,7 +281,9 @@ function analyze(rawText) {
     breakdown.lexical.total += points;
     score += points;
   }
-  if (uniformRhythm) breakdown.structural.uniformRhythm = Math.round((rhythmCut - lengthCV) * (shortText ? 50 : 60)); // up to +15 short, +24 long
+  // Capped at 10: flat rhythm adds to other evidence but cannot flag a text alone.
+  // On development data it alone flagged as many human passages as AI ones.
+  if (uniformRhythm) breakdown.structural.uniformRhythm = Math.min(10, Math.round((rhythmCut - lengthCV) * (shortText ? 50 : 60)));
   if (adverbRate > 5) breakdown.structural.adverbs = Math.round((adverbRate - 5) * 2);
   if (emDashRate > 2.5) breakdown.structural.emDashes = Math.round((emDashRate - 2.5) * 3);
   // Density needs a few sentences: one list in a two-sentence quote is not a habit.

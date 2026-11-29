@@ -22,6 +22,13 @@ that Cadence identifies authorship.
 
 ## Held-out evaluation
 
+`benchmark/heldout-0.9.json` was frozen on 2026-11-28, before the 0.9.0 rule
+changes were scored against anything but development data, and scored once the
+same day. Its builder never saw the rules. Known limits: AI samples run about
+25 words longer than human ones, and human how-to and opinion samples are few.
+Reports for the new rules and for the released 0.8.0 detector are in
+`benchmark/reports/`. It is now development data.
+
 `benchmark/heldout-0.6.json` was frozen on 2026-10-21 and scored once, on
 2026-10-24, after the 0.7.0 vocabulary-variety rule was final. The exact reports
 for the new rule and for the released 0.6.0 detector are in

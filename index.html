@@ -380,7 +380,7 @@ section{padding-block:clamp(3.5rem,8vw,7rem);scroll-margin-top:72px}
     </div>
 
     <!-- signature: live readout -->
-    <div class="readout reveal" id="readout" data-before-score="63" data-before-grade="D" data-after-score="0" data-after-grade="A">
+    <div class="readout reveal" id="readout" data-before-score="62" data-before-grade="D" data-after-score="0" data-after-grade="A">
       <div class="readout-head">
         <span class="file">marketing-draft.txt</span>
         <span class="state"><span class="tdot s-slop"></span><span id="stateLabel">flagged · grade D</span></span>
@@ -401,12 +401,12 @@ section{padding-block:clamp(3.5rem,8vw,7rem);scroll-margin-top:72px}
             <div class="scale-label"><b>0 · clean</b><i>100 · slop</i></div>
             <div class="track">
               <div class="ticks"><span></span><span></span><span></span><span></span><span></span></div>
-              <div class="marker" id="marker" style="left:63%"></div>
+              <div class="marker" id="marker" style="left:62%"></div>
             </div>
             <div class="ticknums"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
           </div>
           <div class="score-block">
-            <div><span class="score-num" id="scoreNum">63</span><span class="score-den"> /100</span></div>
+            <div><span class="score-num" id="scoreNum">62</span><span class="score-den"> /100</span></div>
             <div class="grade">grade <b id="gradeChip">D</b></div>
           </div>
         </div>
@@ -611,15 +611,15 @@ register:</span> brand<span class="fm">
     <div class="wrap">
       <div class="head reveal">
         <h2>A detector you can run yourself.</h2>
-        <p>The engine is plain Node with no runtime dependencies. Local scoring makes no network requests; a URL is fetched only when you ask. The score is deterministic, and each lexical tell is named. On the 122-sample regression corpus, precision is 95.0% and recall is 31.7%. On a fresh 70-sample held-out set it caught 5 of 35 AI samples and left 30 of 35 human passages clean, so most clean AI prose still scores grade A. The corpus is a regression check, not a blind authorship test.</p>
+        <p>The engine is plain Node with no runtime dependencies. Local scoring makes no network requests; a URL is fetched only when you ask. The score is deterministic, and each lexical tell is named. On the 122-sample regression corpus, precision is 100.0% and recall is 28.3%. On a fresh 80-sample held-out set it left 38 of 40 human passages clean and caught 1 of 40 AI samples, so clean AI prose scores grade A. The corpus is a regression check, not a blind authorship test.</p>
       </div>
 
       <div class="det-grid">
-        <div class="terminal reveal" role="img" aria-label="Checked example detector output before and after a rewrite, showing the score drop from 63 to 0.">
+        <div class="terminal reveal" role="img" aria-label="Checked example detector output before and after a rewrite, showing the score drop from 62 to 0.">
           <div class="tbar"><i></i><i></i><i></i></div>
 <pre><span class="cmd">$ node skills/cadence/scripts/deslop.mjs before.txt</span>
 
-Cadence de-slop  ·  <span class="flag">score 63/100  ·  grade D</span>
+Cadence de-slop  ·  <span class="flag">score 62/100  ·  grade D</span>
   <span class="flag">banned-phrase (4)</span>: "In today's world", "When it comes to",
                     "game-changer", "Whether you're"
   <span class="flag">hollow-confidence (5)</span>: "seamlessly", "powerful",
@@ -630,7 +630,7 @@ Cadence de-slop  ·  <span class="flag">score 63/100  ·  grade D</span>
 <span class="cm"># recast into the plain voice, then re-score:</span>
 <span class="cmd">$ node skills/cadence/scripts/deslop.mjs after.txt</span>
 
-Cadence de-slop  ·  <span style="color:var(--panel-good)">score 0/100  ·  grade A</span>     (63 → 0)</pre>
+Cadence de-slop  ·  <span style="color:var(--panel-good)">score 0/100  ·  grade A</span>     (62 → 0)</pre>
         </div>
 
         <div class="reveal">
